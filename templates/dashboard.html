@@ -1,0 +1,61 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<div class="container-fluid p-0">
+    <div class="overflow-x-auto mb-4">
+        <ul class="nav nav-tabs flex-nowrap border-bottom-0">
+            <li class="nav-item">
+                <a class="nav-link active fw-bold text-nowrap" href="#">RESUMO DIÁRIO</a>
+            </li>
+            <li class="nav-item"><a class="nav-link text-muted text-nowrap" href="#">EQUIPAMENTOS</a></li>
+            <li class="nav-item"><a class="nav-link text-muted text-nowrap" href="#">ROTATIVIDADE</a></li>
+        </ul>
+    </div>
+
+    <div class="row g-3">
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-stat shadow-sm">
+                <small class="text-muted text-uppercase fw-semibold" style="font-size: 0.75rem;">Trabalhando</small>
+                <h3>16</h3>
+                <div class="progress mt-3" style="height: 6px;">
+                    <div class="progress-bar" style="width: 43.24%"></div>
+                </div>
+                <div class="text-end"><small class="text-muted">43.24%</small></div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-stat shadow-sm">
+                <small class="text-muted text-uppercase fw-semibold" style="font-size: 0.75rem;">Faltantes</small>
+                <h3>19</h3>
+                <div class="progress mt-3" style="height: 6px;">
+                    <div class="progress-bar" style="width: 51.35%"></div>
+                </div>
+                <div class="text-end"><small class="text-muted">51.35%</small></div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-stat shadow-sm border-light">
+                <small class="text-muted text-uppercase fw-semibold" style="font-size: 0.75rem;">Em Folga</small>
+                <h3>0</h3>
+                <div class="progress mt-3" style="height: 6px; background-color: #eee;">
+                    <div class="progress-bar" style="width: 0%"></div>
+                </div>
+                <div class="text-end"><small class="text-muted">0.00%</small></div>
+            </div>
+        </div>
+
+        <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card-stat shadow-sm">
+                <small class="text-muted text-uppercase fw-semibold" style="font-size: 0.75rem;">Férias</small>
+                <h3>1</h3>
+                <div class="progress mt-3" style="height: 6px;">
+                    <div class="progress-bar" style="width: 2.7%"></div>
+                </div>
+                <div class="text-end"><small class="text-muted">2.70%</small></div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

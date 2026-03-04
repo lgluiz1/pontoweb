@@ -1,0 +1,21 @@
+Django==5.0.4
+
+# Banco MariaDB
+mysqlclient==2.2.4
+
+# Se preferir alternativa mais simples:
+# PyMySQL==1.1.0
+
+# Celery e fila
+celery==5.3.6
+redis==5.0.4
+Pillow==10.3.0
+# Tasks periódicas via Django admin
+django-celery-beat==2.6.0
+
+# Variáveis de ambiente
+django-environ==0.11.2
+
+# Produção futura (opcional mas recomendado)
+gunicorn==21.2.0
+django-celery-beat

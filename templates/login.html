@@ -1,0 +1,54 @@
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Responsivo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root { --primary-color: #34b5c1; --sidebar-bg: #ffffff; }
+        body { background-color: #f4f7f6; font-family: 'Segoe UI', sans-serif; }
+        
+        /* Sidebar Desktop */
+        .sidebar { width: 250px; min-height: 100vh; background: var(--sidebar-bg); border-right: 1px solid #dee2e6; transition: all 0.3s; }
+        .nav-link { color: #444; border-bottom: 1px solid #f8f9fa; padding: 12px 20px; transition: 0.2s; }
+        .nav-link:hover { background: #f0f0f0; color: var(--primary-color); }
+        .nav-link i { width: 25px; }
+
+        /* Estilo dos Cards */
+        .card-stat { background: #fff; border: 1px solid #dee2e6; padding: 20px; border-radius: 4px; height: 100%; }
+        .card-stat h3 { font-size: 2.8rem; font-weight: 700; color: var(--primary-color); margin: 5px 0; }
+        
+        /* Topbar fixa */
+        .top-bar { background: #fff; border-bottom: 1px solid #dee2e6; height: 60px; sticky: top; }
+        
+        @media (max-width: 768px) {
+            .sidebar { display: none; } /* Esconde a sidebar padrão no mobile */
+        }
+    </style>
+</head>
+<body>
+<div class="container vh-100 d-flex justify-content-center align-items-center">
+    <div class="card shadow p-4" style="width: 400px;">
+        <h4 class="text-center mb-4">Login</h4>
+
+        <form method="post">
+            {% csrf_token %}
+
+            <div class="mb-3">
+                <label>Usuário</label>
+                <input type="text" name="username" class="form-control">
+            </div>
+
+            <div class="mb-3">
+                <label>Senha</label>
+                <input type="password" name="password" class="form-control">
+            </div>
+
+            <button class="btn btn-primary w-100">Entrar</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
